@@ -3,16 +3,18 @@
 pkgname=hel-pong
 pkgver=1.0.0
 pkgrel=1
-pkgdesc="Ultimate Pong game for Helwan Linux"
+pkgdesc="Ultimate memory game for Helwan Linux"
 arch=('x86_64')
-url="https://github.com/helwan-linux/helwan-games"
+url="https://github.com/helwan-linux/pong"
 license=('MIT')
 depends=('python' 'python-pygame')
 
-source=("Pong.py" "hel-pong.png" "hel-pong.desktop")
-sha256sums=('SKIP' 'SKIP' 'SKIP')
+source=("git+https://github.com/helwan-linux/pong.git")
+sha256sums=('SKIP')
 
 package() {
+    cd "pong"
+    
     install -Dm755 "Pong.py" \
         "$pkgdir/usr/bin/hel-pong"
 

@@ -1,9 +1,9 @@
 # Maintainer: Saeed Badreldin <saeed@helwanlinux.org>
 
 pkgname=hel-pong
-pkgver=1.0.0
+pkgver=2.0.0
 pkgrel=1
-pkgdesc="Ultimate pong game for Helwan Linux"
+pkgdesc="Ultimate Pong game for Helwan Linux (CPU levels, 2 players, power-ups)"
 arch=('x86_64')
 url="https://github.com/helwan-linux/pong"
 license=('MIT')

@@ -1,8 +1,9 @@
 [Desktop Entry]
 Type=Application
 Name=Hel Pong
-Comment=Classic Pong game for Helwan Linux
+Comment=Ultimate Pong game for Helwan Linux
 Exec=hel-pong
 Icon=hel-pong
 Terminal=false
-Categories=Game;Arcade;
+Categories=Game;ArcadeGame;
+Keywords=pong;arcade;game;helwan;
